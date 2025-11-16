@@ -1,0 +1,37 @@
+name: Train AI Scanner
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          cd backend
+          python -m venv .venv
+          source .venv/bin/activate
+          pip install -r requirements.txt
+      - name: Fetch feeds
+        run: |
+          cd backend
+          source .venv/bin/activate
+          python scripts/fetch_phishing_feeds.py
+      - name: Train model
+        run: |
+          cd backend
+          source .venv/bin/activate
+          python scripts/train_model.py
+      - name: Upload model artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: url-classifier-model
+          path: backend/app/models/url_classifier.joblib
+          if-no-files-found: ignore

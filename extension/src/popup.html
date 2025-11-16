@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CommunityShield</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="../assets/icon-48.png" alt="CommunityShield" />
+      <div>
+        <h1>CommunityShield</h1>
+        <p>UK Scam Protection</p>
+      </div>
+    </header>
+
+    <nav>
+      <button class="tab active" data-tab="home">Home</button>
+      <button class="tab" data-tab="alerts">Alerts</button>
+      <button class="tab" data-tab="dashboard">Dashboard</button>
+      <button class="tab" data-tab="report">Report</button>
+    </nav>
+
+    <main>
+      <section id="home" class="tab-panel active">
+        <div class="home-header">
+          <div class="verdict" id="home-verdict">Loading...</div>
+          <button id="scan-now" class="scan-btn" type="button">Scan current tab</button>
+        </div>
+        <div class="details">
+          <p class="url" id="home-url"></p>
+          <ul id="home-reasons"></ul>
+        </div>
+      </section>
+
+      <section id="alerts" class="tab-panel">
+        <ul id="alerts-list"></ul>
+        <div class="trending">
+          <h3>Trending UK Scams</h3>
+          <ul id="trending-list"></ul>
+        </div>
+      </section>
+
+      <section id="dashboard" class="tab-panel">
+        <div class="stats">
+          <div>
+            <span class="label">Safe</span>
+            <span id="stat-safe">0</span>
+          </div>
+          <div>
+            <span class="label">Caution</span>
+            <span id="stat-caution">0</span>
+          </div>
+          <div>
+            <span class="label">Danger</span>
+            <span id="stat-danger">0</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="report" class="tab-panel">
+        <form id="report-form">
+          <label>
+            URL
+            <input type="url" name="url" id="report-url" required />
+          </label>
+          <label>
+            Description
+            <textarea name="description" id="report-description" rows="3" required></textarea>
+          </label>
+          <label>
+            Your Email (optional)
+            <input type="email" name="email" id="report-email" />
+          </label>
+          <label>
+            Evidence URL (optional)
+            <input type="url" name="evidence" id="report-evidence" />
+          </label>
+          <label>
+            Tags (comma separated)
+            <input type="text" name="tags" id="report-tags" placeholder="phishing, parcel" />
+          </label>
+          <button type="submit" class="submit-btn">Submit Report</button>
+        </form>
+        <p id="report-status" class="report-status"></p>
+      </section>
+    </main>
+
+    <footer>
+      <small>Phase 1 MVP</small>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,263 @@
+:root {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0f172a;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  padding: 0;
+  background: #f8fafc;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem 0.5rem;
+}
+
+header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+header p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.8rem;
+}
+
+nav {
+  display: flex;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tab {
+  flex: 1;
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.tab.active {
+  border-bottom-color: #2563eb;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+main {
+  padding: 0.75rem 1rem;
+  min-height: 220px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.verdict {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.verdict.safe {
+  color: #16a34a;
+}
+
+.verdict.caution {
+  color: #d97706;
+}
+
+.verdict.danger {
+  color: #dc2626;
+}
+
+.details {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.scan-btn {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #fff;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.scan-btn[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.url {
+  font-size: 0.8rem;
+  color: #475569;
+  word-break: break-all;
+}
+
+#home-reasons {
+  padding-left: 1.25rem;
+}
+
+#home-reasons li {
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+#alerts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.alert-item {
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+
+.alert-item .url {
+  color: #be123c;
+  font-weight: 600;
+}
+
+.alert-item .timestamp {
+  font-size: 0.7rem;
+  color: #881337;
+}
+
+.stats {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.stats div {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #cbd5f5;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.stats .label {
+  display: block;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.stats span:last-child {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.trending {
+  margin-top: 0.75rem;
+  background: #f1f5f9;
+  border: 1px solid #cbd5f5;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+
+.trending h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #0f172a;
+}
+
+#trending-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.trending-item {
+  font-size: 0.8rem;
+  color: #334155;
+}
+
+.trending-item strong {
+  color: #1d4ed8;
+}
+
+#report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#report-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.8rem;
+  color: #0f172a;
+}
+
+#report-form input,
+#report-form textarea {
+  margin-top: 0.25rem;
+  padding: 0.45rem;
+  border-radius: 0.4rem;
+  border: 1px solid #cbd5f5;
+  font-size: 0.85rem;
+}
+
+.submit-btn {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+}
+
+.report-status {
+  font-size: 0.8rem;
+  min-height: 1rem;
+  margin-top: 0.25rem;
+}
+
+footer {
+  text-align: center;
+  padding-bottom: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.7rem;
+}

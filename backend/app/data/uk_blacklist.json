@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "source": "Phase 1 seed list",
+    "updated": "2024-05-25"
+  },
+  "dangerous_domains": [
+    "hmrc-refund-secure.com",
+    "royalmail-redirect-gb.net",
+    "lloyds-secure-login.co",
+    "natwest-login-helpdesk.com",
+    "hsbc-auth-update.net",
+    "dwp-benefits-check.com"
+  ],
+  "keyword_rules": [
+    {"keyword": "hmrc", "severity": 80, "notes": "HMRC tax scam variant"},
+    {"keyword": "royalmail", "severity": 75, "notes": "Parcel redelivery scam"},
+    {"keyword": "delivery", "severity": 50, "notes": "Generic delivery lure"},
+    {"keyword": "banking", "severity": 45, "notes": "Banking login copy"},
+    {"keyword": "hsbc", "severity": 70, "notes": "HSBC phishing"},
+    {"keyword": "lloyds", "severity": 70, "notes": "Lloyds phishing"},
+    {"keyword": "barclays", "severity": 70, "notes": "Barclays phishing"},
+    {"keyword": "dhl", "severity": 55, "notes": "Logistics lure"},
+    {"keyword": "covid", "severity": 50, "notes": "Health/passport scam"}
+  ],
+  "suspicious_tlds": [".zip", ".top", ".quest", ".gq", ".tk"],
+  "generic_keywords": [
+    {"keyword": "secure", "severity": 35, "notes": "Generic 'secure' lure"},
+    {"keyword": "login", "severity": 40, "notes": "Login harvesting keyword"},
+    {"keyword": "verify", "severity": 40, "notes": "Verification lure"},
+    {"keyword": "update", "severity": 35, "notes": "Unexpected update request"},
+    {"keyword": "account", "severity": 30, "notes": "Account credential lure"},
+    {"keyword": "support", "severity": 25, "notes": "Fake support lure"}
+  ],
+  "suspicious_subdomains": [
+    {"keyword": "login", "severity": 35},
+    {"keyword": "signin", "severity": 35},
+    {"keyword": "secure", "severity": 30},
+    {"keyword": "verify", "severity": 35}
+  ],
+  "query_indicators": [
+    {"keyword": "session", "severity": 20},
+    {"keyword": "token", "severity": 20},
+    {"keyword": "otp", "severity": 25},
+    {"keyword": "password", "severity": 35}
+  ],
+  "punycode_penalty": 35,
+  "hyphen_threshold": 4,
+  "hyphen_penalty": 20,
+  "critical_allowlist": [
+    {"label": "UK Government", "domains": ["gov.uk", "service.gov.uk", "police.uk"]},
+    {"label": "NHS", "domains": ["nhs.uk", "nhs.net"]},
+    {"label": "Barclays", "domains": ["barclays.co.uk", "barclays.com"]},
+    {"label": "NatWest", "domains": ["natwest.com", "natwestgroup.com"]},
+    {"label": "HSBC", "domains": ["hsbc.co.uk", "hsbc.com"]}
+  ],
+  "brand_mismatches": [
+    {"brand": "hmrc", "allowed_domains": ["service.gov.uk", "hmrc.gov.uk"]},
+    {"brand": "royalmail", "allowed_domains": ["royalmail.com", "royalmailgroup.com"]},
+    {"brand": "lloyds", "allowed_domains": ["lloydsbank.com"]},
+    {"brand": "natwest", "allowed_domains": ["natwest.com"]},
+    {"brand": "hsbc", "allowed_domains": ["hsbc.co.uk", "hsbc.com"]}
+  ]
+}

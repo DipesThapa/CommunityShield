@@ -1,0 +1,17 @@
+{
+  "reports": [
+    {
+      "id": "206a21e3-9f47-41be-b30a-c63ab829f601",
+      "url": "http://127.0.0.1:8080/login.html",
+      "description": "asd",
+      "reporter_email": null,
+      "evidence_url": null,
+      "tags": [],
+      "status": "pending",
+      "verdict": null,
+      "moderator_notes": null,
+      "created_at": "2025-11-16T11:18:46.110434+00:00",
+      "updated_at": "2025-11-16T11:18:46.110434+00:00"
+    }
+  ]
+}
